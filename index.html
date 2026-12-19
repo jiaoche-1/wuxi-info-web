@@ -1,0 +1,2747 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>寻人启事_雾溪县寻人信息网</title>
+<style>
+  * {
+    box-sizing: border-box;
+  }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    color: #222222;
+    font-family: SimSun, "宋体", "Songti SC", "STSong", "NSimSun", serif;
+    font-size: 14px;
+    line-height: 1.6;
+    -webkit-text-size-adjust: 100%;
+  }
+  a {
+    color: #154c8e;
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+    color: #0b3366;
+  }
+
+  /* 顶部蓝色横幅 */
+  .site-header {
+    background: linear-gradient(180deg, #2460a4 0%, #174986 100%);
+    color: #ffffff;
+    border-bottom: 1px solid #123b6d;
+  }
+  .header-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 16px 20px 14px;
+  }
+  .site-title {
+    margin: 0;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    line-height: 1.25;
+    text-shadow: 1px 1px 2px rgba(0, 20, 50, 0.35);
+    cursor: pointer;
+    display: inline-block;
+  }
+  .site-credit {
+    font-size: 13px;
+    font-weight: normal;
+    letter-spacing: 0.5px;
+    color: #d8e8f8;
+    margin-left: 6px;
+    text-shadow: none;
+    vertical-align: baseline;
+  }
+  .site-subtitle {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: #cde0f5;
+    letter-spacing: 1px;
+  }
+
+  /* 浅蓝色导航栏 */
+  .site-nav {
+    background-color: #e4edf7;
+    border-top: 1px solid #5b8cc4;
+    border-bottom: 1px solid #b5c8df;
+  }
+  .nav-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 18px;
+    min-height: 36px;
+  }
+  .nav-link {
+    color: #0e3c76;
+    font-size: 14px;
+    padding: 7px 2px;
+    display: inline-block;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .nav-link:hover {
+    color: #002255;
+    text-decoration: underline;
+  }
+  .nav-link.active {
+    font-weight: bold;
+    color: #0a2d5c;
+  }
+
+  /* 面包屑与会员状态栏 */
+  .sub-bar {
+    background-color: #ffffff;
+    border-bottom: 1px dotted #cccccc;
+  }
+  .sub-bar-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 8px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #555555;
+  }
+  .breadcrumb a {
+    color: #555555;
+  }
+  .breadcrumb a:hover {
+    color: #154c8e;
+  }
+  .user-status {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+  }
+  .user-welcome {
+    color: #174986;
+  }
+  .user-status a {
+    color: #0033cc;
+  }
+
+  /* 主体内容区 */
+  .main-wrap {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px 20px 44px;
+    min-height: 460px;
+  }
+
+  /* 列表页标题与列表 */
+  .section-heading {
+    margin: 0 0 12px;
+    padding-bottom: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    color: #174986;
+    border-bottom: 2px solid #1e5a9e;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+  .section-sub-action {
+    font-size: 12px;
+    font-weight: normal;
+    color: #154c8e;
+  }
+  .notice-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .notice-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 9px 4px;
+    border-bottom: 1px dotted #d6d6d6;
+  }
+  .notice-item:hover {
+    background-color: #f7fafd;
+  }
+  .notice-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    flex: 1;
+  }
+  .notice-link {
+    font-size: 15px;
+    color: #154c8e;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .badge-new {
+    display: inline-block;
+    font-size: 11px;
+    color: #cc0000;
+    border: 1px solid #e0a0a0;
+    background-color: #fff4f4;
+    padding: 0 4px;
+    line-height: 1.4;
+    flex-shrink: 0;
+  }
+  .notice-time {
+    font-family: Tahoma, SimSun, sans-serif;
+    font-size: 13px;
+    color: #777777;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .list-footer {
+    margin-top: 16px;
+    text-align: center;
+    font-size: 12px;
+    color: #666666;
+  }
+
+  /* 经典 2008 表单盒子 */
+  .form-box {
+    border: 1px solid #b5c8df;
+    background-color: #ffffff;
+    max-width: 780px;
+    margin: 6px auto 0;
+  }
+  .form-box-header {
+    background-color: #e8f0fa;
+    border-bottom: 1px solid #c5d7ea;
+    padding: 9px 14px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #174986;
+  }
+  .form-box-body {
+    padding: 22px 24px 26px;
+  }
+  .form-row {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 14px;
+    gap: 10px;
+  }
+  .form-label {
+    width: 108px;
+    text-align: right;
+    padding-top: 5px;
+    color: #333333;
+    font-size: 14px;
+    flex-shrink: 0;
+  }
+  .form-control-wrap {
+    flex: 1;
+    min-width: 0;
+  }
+  .classic-input,
+  .classic-textarea {
+    font-family: SimSun, "宋体", sans-serif;
+    font-size: 14px;
+    color: #222222;
+    border: 1px solid #8fa9c7;
+    background-color: #ffffff;
+    padding: 5px 7px;
+    outline: none;
+    max-width: 100%;
+  }
+  .classic-input:focus,
+  .classic-textarea:focus {
+    border-color: #2460a4;
+    background-color: #fcfdff;
+  }
+  .input-md {
+    width: 240px;
+  }
+  .input-sm {
+    width: 96px;
+  }
+  .input-xs {
+    width: 72px;
+  }
+  .classic-textarea {
+    width: 100%;
+    max-width: 520px;
+    min-height: 132px;
+    resize: vertical;
+    line-height: 1.7;
+  }
+  .post-warning-red {
+    color: #cc0000;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 6px;
+  }
+  #pContent::placeholder {
+    color: #cc0000;
+    font-weight: bold;
+    opacity: 1;
+  }
+
+  /* 经典 IE/XP 立体灰按钮 */
+  .classic-btn {
+    font-family: SimSun, "宋体", sans-serif;
+    font-size: 14px;
+    color: #111111;
+    background: linear-gradient(180deg, #ffffff 0%, #ecebe6 60%, #d8d5cc 100%);
+    border: 1px solid #7f9db9;
+    border-radius: 2px;
+    padding: 5px 20px;
+    cursor: pointer;
+    line-height: 1.3;
+  }
+  .classic-btn:hover {
+    background: linear-gradient(180deg, #ffffff 0%, #e4ecf7 60%, #cdddf0 100%);
+    border-color: #3c7fb1;
+  }
+  .classic-btn:active {
+    background: #d8e2ee;
+  }
+  .classic-btn-primary {
+    border-color: #2c64a0;
+    color: #0e3c76;
+    font-weight: bold;
+  }
+  .classic-btn-danger {
+    color: #a61c1c;
+    border-color: #c79a9a;
+    padding: 3px 10px;
+    font-size: 12px;
+  }
+
+  /* 验证码 */
+  .captcha-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .captcha-canvas {
+    border: 1px solid #a89f8d;
+    background-color: #f0ece0;
+    cursor: pointer;
+    vertical-align: middle;
+    display: block;
+  }
+  .captcha-hint {
+    font-size: 12px;
+    color: #777777;
+  }
+
+  /* 照片选择行 */
+  .file-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .file-display {
+    width: 240px;
+    max-width: 100%;
+    background-color: #efefef;
+    color: #555555;
+  }
+  .photo-preview-mini {
+    margin-top: 8px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    color: #555555;
+  }
+  .photo-preview-mini img {
+    width: 56px;
+    height: 70px;
+    object-fit: cover;
+    border: 1px solid #cccccc;
+  }
+
+  .form-error {
+    color: #cc0000;
+    font-size: 13px;
+    margin-bottom: 12px;
+    padding: 6px 10px;
+    background-color: #fff3f3;
+    border: 1px solid #e6b8b8;
+  }
+  .form-info {
+    color: #174986;
+    font-size: 13px;
+    margin-bottom: 12px;
+    padding: 6px 10px;
+    background-color: #f0f6fc;
+    border: 1px solid #c5d7ea;
+  }
+  .form-note-below {
+    max-width: 780px;
+    margin: 10px auto 0;
+    font-size: 13px;
+    color: #666666;
+  }
+  .inline-link-action {
+    margin-left: 14px;
+    font-size: 13px;
+    color: #154c8e;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  /* 注册成功过渡页 */
+  .redirect-box {
+    max-width: 520px;
+    margin: 48px auto;
+    border: 1px solid #b5c8df;
+    background-color: #f8fbff;
+    padding: 32px 24px;
+    text-align: center;
+    color: #174986;
+    font-size: 16px;
+  }
+  .redirect-sub {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #666666;
+  }
+
+  /* 寻人详情页 */
+  .detail-wrap {
+    max-width: 820px;
+    margin: 0 auto;
+    padding-top: 6px;
+  }
+  .detail-title {
+    margin: 4px 0 10px;
+    text-align: center;
+    color: #cc0000;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 5px;
+  }
+  .detail-meta {
+    text-align: center;
+    font-size: 13px;
+    color: #777777;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e2e2e2;
+    margin-bottom: 22px;
+    font-family: Tahoma, SimSun, sans-serif;
+  }
+  .detail-meta span {
+    margin: 0 10px;
+  }
+  .detail-main {
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    margin-bottom: 24px;
+  }
+  .detail-photo-box {
+    width: 140px;
+    height: 176px;
+    flex-shrink: 0;
+    background-color: #efefef;
+    border: 1px solid #cccccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888888;
+    font-size: 13px;
+    overflow: hidden;
+  }
+  .detail-photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .detail-body {
+    flex: 1;
+    min-width: 0;
+    font-size: 15px;
+    line-height: 2.05;
+    color: #1a1a1a;
+    word-break: break-word;
+  }
+  .detail-body p {
+    margin: 0 0 10px;
+  }
+
+  /* 联系方式经典表格 */
+  .contact-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 14px;
+  }
+  .contact-table th,
+  .contact-table td {
+    border: 1px solid #c5d7ea;
+    padding: 8px 12px;
+    text-align: left;
+  }
+  .contact-table th {
+    width: 120px;
+    background-color: #edf4fc;
+    color: #174986;
+    font-weight: normal;
+    text-align: center;
+  }
+  .contact-table td {
+    background-color: #ffffff;
+    color: #222222;
+  }
+
+  /* 详情页分享与操作栏 */
+  .detail-actions {
+    margin-top: 20px;
+    padding: 12px 14px;
+    background-color: #f4f8fc;
+    border: 1px solid #d2e0ef;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .detail-actions-left {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+  .share-feedback {
+    margin-top: 10px;
+    padding: 10px 12px;
+    background-color: #f1faef;
+    border: 1px solid #a8d4a0;
+    color: #236120;
+    font-size: 13px;
+  }
+  .share-image-panel {
+    margin-top: 12px;
+    padding: 12px 14px;
+    background-color: #f8fbff;
+    border: 1px solid #b5c8df;
+  }
+  .share-image-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 10px;
+    font-size: 13px;
+    color: #174986;
+  }
+  .share-image-btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .share-image-preview-wrap {
+    text-align: center;
+    background-color: #eef3f9;
+    border: 1px dashed #b5c8df;
+    padding: 10px;
+  }
+  .share-image-preview-wrap img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #cccccc;
+    background-color: #ffffff;
+  }
+  .share-url-box {
+    margin-top: 6px;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+  }
+  .share-url-input {
+    flex: 1;
+    min-width: 0;
+    font-family: Tahoma, monospace;
+    font-size: 12px;
+    padding: 4px 6px;
+    border: 1px solid #9ab896;
+    background-color: #ffffff;
+    color: #333333;
+  }
+  .detail-sign {
+    margin-top: 28px;
+    padding-top: 10px;
+    border-top: 1px dotted #d6d6d6;
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #888888;
+  }
+
+  /* 空状态与联系我们 */
+  .empty-state {
+    padding: 44px 16px;
+    text-align: center;
+    color: #666666;
+    border: 1px dotted #cccccc;
+    background-color: #fafafa;
+  }
+  .info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+  }
+  .info-table th,
+  .info-table td {
+    border: 1px solid #c5d7ea;
+    padding: 10px 14px;
+    text-align: left;
+  }
+  .info-table th {
+    width: 130px;
+    background-color: #edf4fc;
+    color: #174986;
+    font-weight: normal;
+  }
+
+  /* 我发布的信息表格 */
+  .my-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  .my-table th,
+  .my-table td {
+    border: 1px solid #c5d7ea;
+    padding: 8px 10px;
+    text-align: left;
+  }
+  .my-table th {
+    background-color: #edf4fc;
+    color: #174986;
+  }
+  .my-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  /* 页脚 */
+  .site-footer {
+    border-top: 1px solid #dcdcdc;
+    background-color: #ffffff;
+    text-align: center;
+    padding: 16px 12px 24px;
+    font-size: 12px;
+    color: #888888;
+    line-height: 1.8;
+  }
+  .footer-disclaimer {
+    color: #cc0000;
+    font-weight: bold;
+    margin-left: 8px;
+  }
+  .footer-support-row {
+    margin-bottom: 6px;
+  }
+  .footer-support-link {
+    color: #164a84;
+    text-decoration: underline;
+    font-size: 12px;
+  }
+  .footer-support-link:hover {
+    color: #cc0000;
+  }
+
+  /* 轻提示 Toast */
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: 26px;
+    transform: translateX(-50%);
+    background-color: #174986;
+    color: #ffffff;
+    padding: 8px 16px;
+    border: 1px solid #0d325e;
+    font-size: 13px;
+    z-index: 9999;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    max-width: 90vw;
+    text-align: center;
+  }
+
+  .hidden {
+    display: none !important;
+  }
+
+  /* 彩蛋提示横幅（醒目复古弹窗风格） */
+  /* ==================== 置顶现实公益：宝贝回家寻子网 ==================== */
+  .notice-item-welfare {
+    background: #fff9f7;
+    border-bottom: 1px solid #f0d4cf;
+  }
+  .notice-item-welfare:hover {
+    background: #fff1ee;
+  }
+  .badge-pinned {
+    display: inline-block;
+    background: #c81616;
+    color: #fff;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 1px 5px;
+    margin-right: 6px;
+    line-height: 1.4;
+    vertical-align: middle;
+  }
+  .notice-link-welfare,
+  .notice-link-welfare:visited {
+    color: #c81616 !important;
+    font-weight: bold;
+  }
+  .notice-link-welfare:hover {
+    color: #9e0b0b !important;
+    text-decoration: underline;
+  }
+  .notice-time-welfare {
+    color: #c81616;
+    font-weight: bold;
+  }
+  .welfare-box {
+    border: 1px solid #e2b8b2;
+    background: #fffdfb;
+    margin: 10px 0 18px;
+  }
+  .welfare-box-header {
+    background: #c81616;
+    color: #fff;
+    padding: 10px 14px;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+  }
+  .welfare-box-body {
+    padding: 16px 18px;
+    line-height: 1.85;
+    font-size: 14px;
+    color: #222;
+  }
+  .welfare-box-body p {
+    margin: 0 0 12px;
+  }
+  .welfare-channels {
+    background: #fff6f4;
+    border: 1px solid #f0cbc4;
+    padding: 12px 14px;
+    margin: 14px 0;
+  }
+  .welfare-channels ul {
+    margin: 0;
+    padding-left: 18px;
+  }
+  .welfare-channels li {
+    margin: 6px 0;
+  }
+  .welfare-cta-row {
+    margin: 16px 0 14px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+  }
+  .welfare-cta-btn {
+    display: inline-block;
+    background: #c81616;
+    color: #fff !important;
+    text-decoration: none !important;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 8px 16px;
+    border: 1px solid #960f0f;
+  }
+  .welfare-cta-btn:hover {
+    background: #a81010;
+  }
+  .welfare-note {
+    font-size: 12px;
+    color: #666;
+    border-top: 1px dashed #e2c8c4;
+    padding-top: 10px;
+    margin-top: 12px;
+  }
+  .welfare-wish {
+    margin-top: 12px;
+    color: #8f1d1d;
+    font-weight: bold;
+  }
+
+  .easter-egg-banner {
+    position: fixed;
+    top: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+    width: calc(100% - 24px);
+    max-width: 560px;
+    background-color: #fffef5;
+    border: 2px solid #cc0000;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.32);
+    font-family: SimSun, "宋体", "Songti SC", serif;
+    color: #222222;
+  }
+  .easter-egg-head {
+    background: linear-gradient(180deg, #cc0000 0%, #990000 100%);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 6px 12px;
+    letter-spacing: 1px;
+  }
+  .easter-egg-body {
+    padding: 12px 14px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  .easter-egg-msg {
+    flex: 1 1 240px;
+    color: #222222;
+  }
+  .easter-egg-msg strong {
+    color: #cc0000;
+  }
+  .easter-egg-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .easter-egg-restore {
+    border-color: #990000;
+    color: #990000;
+    font-weight: bold;
+    padding: 5px 14px;
+  }
+
+  /* 手机端右侧复古浮窗（仅首页生效，跳转千禧转码器） */
+  .mobile-float-dock {
+    display: none;
+  }
+  @media (max-width: 768px) {
+    .mobile-float-dock {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: fixed;
+      right: 0;
+      top: 56%;
+      transform: translateY(-50%);
+      z-index: 9000;
+      background-color: #ffffff;
+      border: 1px solid #c5d7ea;
+      border-right: none;
+      border-radius: 8px 0 0 8px;
+      box-shadow: -2px 3px 10px rgba(23, 73, 134, 0.14);
+      overflow: hidden;
+      transition: transform 0.35s ease, opacity 0.35s ease;
+    }
+    .mobile-float-dock.retracted {
+      transform: translate(100%, -50%);
+      opacity: 0;
+      pointer-events: none;
+    }
+    .mobile-float-link {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 10px 9px 9px;
+      color: #154c8e;
+      text-decoration: none;
+      font-family: SimSun, "宋体", "Songti SC", serif;
+      text-align: center;
+    }
+    .mobile-float-link:hover,
+    .mobile-float-link:active {
+      color: #0b3366;
+      background-color: #f4f8fc;
+      text-decoration: none;
+    }
+    .mobile-float-text {
+      writing-mode: vertical-rl;
+      font-size: 14px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      line-height: 1.2;
+      color: #154c8e;
+    }
+    .mobile-float-close {
+      width: 100%;
+      border: none;
+      border-top: 1px solid #d6e2f0;
+      background-color: #ffffff;
+      color: #888888;
+      font-family: SimSun, "宋体", sans-serif;
+      font-size: 11px;
+      padding: 4px 0;
+      cursor: pointer;
+      line-height: 1.2;
+    }
+  }
+
+  /* 移动端适配 */
+  @media (max-width: 640px) {
+    .header-inner {
+      padding: 14px 14px 12px;
+    }
+    .site-title {
+      font-size: 22px;
+    }
+    .nav-inner {
+      padding: 4px 14px;
+      gap: 2px 14px;
+    }
+    .sub-bar-inner {
+      padding: 8px 14px;
+    }
+    .main-wrap {
+      padding: 16px 14px 36px;
+    }
+    .form-box-body {
+      padding: 16px 14px 20px;
+    }
+    .form-row {
+      flex-direction: column;
+      gap: 5px;
+    }
+    .form-label {
+      width: auto;
+      text-align: left;
+      padding-top: 0;
+    }
+    .classic-input,
+    .classic-textarea {
+      font-size: 16px;
+      width: 100%;
+    }
+    .input-sm,
+    .input-xs,
+    .file-display {
+      width: 100%;
+    }
+    .detail-main {
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+    .detail-body {
+      width: 100%;
+    }
+    .contact-table th {
+      width: 88px;
+    }
+    .notice-time {
+      font-size: 12px;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <!-- 顶部蓝色横幅 -->
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title" id="brandHomeBtn">雾溪县寻人信息网<span class="site-credit">（原创抖音：jadespart，powered by 陈小英家的🐮）</span></h1>
+      <p class="site-subtitle">寻人寻亲　公益平台　让每一个人都能回家</p>
+    </div>
+  </header>
+
+  <!-- 浅蓝色导航栏 -->
+  <nav class="site-nav" aria-label="主导航">
+    <div class="nav-inner" id="mainNav">
+      <a class="nav-link" data-route="home" href="#/">首页</a>
+      
+      <a class="nav-link" data-route="xunren" href="#/xunren">寻人启事</a>
+      <a class="nav-link" data-route="xunqin" href="#/xunqin">寻亲启事</a>
+      <a class="nav-link" data-route="renling" href="#/renling">认领启事</a>
+      <a class="nav-link" data-route="post" href="#/post">发布信息</a>
+      <a class="nav-link" data-route="contact" href="#/contact">联系我们</a>
+      
+    </div>
+  </nav>
+
+  <!-- 面包屑与会员状态栏 -->
+  <div class="sub-bar">
+    <div class="sub-bar-inner">
+      <div class="breadcrumb" id="breadcrumb">当前位置：<a href="#/">首页</a> &gt; 寻人启事</div>
+      <div class="user-status" id="userStatusBar"></div>
+    </div>
+  </div>
+
+  <!-- 主内容区 -->
+  <main class="main-wrap" id="appMain"></main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+雾溪县寻人信息网　版权所有<span class="footer-disclaimer">纯属娱乐，虚构演绎，与任何现实人物或事件无关</span>
+  </footer>
+
+  <!-- 手机端右侧复古浮窗（仅首页显示） -->
+  <aside class="mobile-float-dock" id="mobileFloatDock" aria-label="千禧转码器快捷入口">
+    
+    <button class="mobile-float-close" type="button" id="closeFloatBtn" aria-label="关闭浮窗">收起</button>
+  </aside>
+
+  <!-- 40秒乱码彩蛋醒目提示栏 -->
+  <div class="easter-egg-banner hidden" id="easterEggBanner" role="alert" aria-live="assertive">
+    <div class="easter-egg-head">★ 恭喜发现彩蛋！</div>
+    <div class="easter-egg-body">
+      <div class="easter-egg-msg">
+        <strong>页面已触发千禧乱码彩蛋</strong>（UTF-8 → GBK 真实编码错乱），点击右侧按钮可随时恢复正常（恢复后本次浏览不会再次触发）。
+      </div>
+      <div class="easter-egg-actions">
+        <button class="classic-btn easter-egg-restore" type="button" id="restoreMojibakeBtn">恢复正常</button>
+        
+      </div>
+    </div>
+  </div>
+
+  <!-- 轻提示 -->
+  <div class="toast hidden" id="toastBox" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ==================== 存储封装（Cookie + localStorage + 内存回退） ==================== */
+  var memStore = {};
+  var COOKIE_PREFIX = 'wx_xr_';
+
+  function writeCookie(key, value) {
+    try {
+      var encoded = encodeURIComponent(value);
+      if (encoded.length > 3600) return false;
+      document.cookie = COOKIE_PREFIX + key + '=' + encoded + '; path=/; max-age=2592000; SameSite=Lax';
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function readCookie(key) {
+    try {
+      var name = COOKIE_PREFIX + key + '=';
+      var parts = (document.cookie || '').split(';');
+      for (var i = 0; i < parts.length; i++) {
+        var c = parts[i].trim();
+        if (c.indexOf(name) === 0) {
+          return decodeURIComponent(c.substring(name.length));
+        }
+      }
+    } catch (e) {}
+    return null;
+  }
+
+  function removeCookie(key) {
+    try {
+      document.cookie = COOKIE_PREFIX + key + '=; path=/; max-age=0; SameSite=Lax';
+    } catch (e) {}
+  }
+
+  function saveJSON(key, obj) {
+    var raw = JSON.stringify(obj);
+    memStore[key] = raw;
+    writeCookie(key, raw);
+    try {
+      window.localStorage.setItem(COOKIE_PREFIX + key, raw);
+    } catch (e) {}
+  }
+
+  function loadJSON(key, fallback) {
+    var raw = null;
+    try {
+      raw = window.localStorage.getItem(COOKIE_PREFIX + key);
+    } catch (e) {}
+    if (!raw) raw = readCookie(key);
+    if (!raw && memStore[key]) raw = memStore[key];
+    if (!raw) return fallback;
+    try {
+      return JSON.parse(raw);
+    } catch (e) {
+      return fallback;
+    }
+  }
+
+  function clearKey(key) {
+    delete memStore[key];
+    removeCookie(key);
+    try {
+      window.localStorage.removeItem(COOKIE_PREFIX + key);
+    } catch (e) {}
+  }
+
+  /* ==================== 内置预置数据（按视频 07:25 一比一复刻） ==================== */
+  var BUILTIN_POSTS = [
+    {
+      id: '415',
+      name: '梁嘉豪',
+      gender: '男',
+      birth: '1987年6月2日',
+      missingTime: '2008年11月29日',
+      publishedAt: '2008-11-29 23:08',
+      views: 1,
+      photo: '',
+      content: '梁嘉豪，男，一九八七年六月二日生，珠澜省穗州市人。\n二〇〇八年十一月二十九日起与家人朋友失去联系。\n有知其下落者，请与联系人联系，必有重谢。',
+      contact: '梁嘉豪',
+      phone: '',
+      author: 'liangjiahao',
+      builtin: true
+    },
+    {
+      id: '414',
+      name: '谭守一',
+      gender: '男',
+      birth: '1987年2月8日',
+      missingTime: '2008年11月29日',
+      publishedAt: '2008-11-29 22:41',
+      views: 1,
+      photo: '',
+      content: '谭守一，男，一九八七年二月八日生，潇沅省麓城市人。\n二〇〇八年十一月二十九日起与家人朋友失去联系。\n有知其下落者，请与联系人联系，必有重谢。',
+      contact: '彭凯',
+      phone: '',
+      author: 'pengkai',
+      builtin: true
+    },
+    {
+      id: '413',
+      name: '彭凯',
+      gender: '男',
+      birth: '1987年8月15日',
+      missingTime: '2008年11月29日',
+      publishedAt: '2008-11-29 15:12',
+      views: 1,
+      photo: '',
+      content: '彭凯，男，一九八七年八月十五日生，潇沅省麓城市人。\n二〇〇八年十一月二十九日下午起与家人朋友失去联系。\n有知其下落者，请与联系人联系，必有重谢。',
+      contact: '谭守一',
+      phone: '',
+      author: 'tanshouyi',
+      builtin: true
+    },
+    {
+      id: '411',
+      name: '汤向阳',
+      gender: '男',
+      birth: '1979年4月18日',
+      missingTime: '2008年11月26日',
+      publishedAt: '2008-11-26 22:47',
+      views: 19,
+      photo: '',
+      content: '汤向阳，男，一九七九年四月十八日生，雾溪县城关镇人。\n二〇〇八年十一月二十六日傍晚外出办事后未归，至今与家人失去联系。外出时身穿深蓝色夹克、黑色长裤。\n有知其下落者，请与联系人联系，家人万分焦急，必有重谢。',
+      contact: '汤建国',
+      phone: '0739-82145xx',
+      author: 'system',
+      builtin: true
+    },
+    {
+      id: '410',
+      name: '秦长江',
+      gender: '男',
+      birth: '1954年9月11日',
+      missingTime: '2008年11月26日',
+      publishedAt: '2008-11-26 18:26',
+      views: 27,
+      photo: '',
+      content: '秦长江，男，一九五四年九月十一日生，雾溪县青石乡人，身高约168厘米，中等身材，说话带本地口音。\n二〇〇八年十一月二十六日上午于县农贸市场附近走失，至今未归。\n有见过该老人或知其下落者，请尽快与家属联系，万分感谢。',
+      contact: '秦志明',
+      phone: '138742109xx',
+      author: 'system',
+      builtin: true
+    },
+    {
+      id: '409',
+      name: '宋翠英',
+      gender: '女',
+      birth: '1948年3月5日',
+      missingTime: '2008年11月26日',
+      publishedAt: '2008-11-26 15:41',
+      views: 34,
+      photo: '',
+      content: '宋翠英，女，一九四八年三月五日生，雾溪县白河镇人，短发微白，略微驼背，记忆力减退。\n二〇〇八年十一月二十六日清晨离家散步后走失，上身穿暗红色棉袄。\n恳请好心人留意，如有线索请与联系人联系，定当酬谢。',
+      contact: '刘桂兰',
+      phone: '0739-82301xx',
+      author: 'system',
+      builtin: true
+    },
+    {
+      id: '408',
+      name: '王婷',
+      gender: '女',
+      birth: '1991年7月22日',
+      missingTime: '2008年11月25日',
+      publishedAt: '2008-11-26 12:23',
+      views: 42,
+      photo: '',
+      content: '王婷，女，一九九一年七月二十二日生，雾溪县第一中学高二学生，齐肩直发，身高约162厘米。\n二〇〇八年十一月二十五日晚自习放学后未回家，手机处于关机状态。\n有知其去向者请速与家人联系，父母心急如焚，必有重谢。',
+      contact: '王德海',
+      phone: '139742855xx',
+      author: 'system',
+      builtin: true
+    },
+    {
+      id: '407',
+      name: '张玉芬',
+      gender: '女',
+      birth: '1963年12月9日',
+      missingTime: '2008年11月25日',
+      publishedAt: '2008-11-26 09:46',
+      views: 31,
+      photo: '',
+      content: '张玉芬，女，一九六三年十二月九日生，雾溪县南山村人。\n二〇〇八年十一月二十五日下午前往县城探亲途中失去联系，至今未归。\n有知情者请与家人联系，感激不尽。',
+      contact: '周明华',
+      phone: '0739-82677xx',
+      author: 'system',
+      builtin: true
+    },
+    {
+      id: '406',
+      name: '孟文军',
+      gender: '男',
+      birth: '1982年1月15日',
+      missingTime: '2008年11月25日',
+      publishedAt: '2008-11-26 07:39',
+      views: 25,
+      photo: '',
+      content: '孟文军，男，一九八二年一月十五日生，雾溪县东关街道人，身高约174厘米，偏瘦。\n二〇〇八年十一月二十五日中午离家后音讯全无，未携带身份证件。\n如有知其下落者，请与家属联系，必有重谢。',
+      contact: '孟庆生',
+      phone: '135742031xx',
+      author: 'system',
+      builtin: true
+    },
+    {
+      id: '405',
+      name: '宋丽华',
+      gender: '女',
+      birth: '1976年10月30日',
+      missingTime: '2008年11月25日',
+      publishedAt: '2008-11-25 21:38',
+      views: 38,
+      photo: '',
+      content: '宋丽华，女，一九七六年十月三十日生，雾溪县城关镇人。\n二〇〇八年十一月二十五日下午外出后未归，与家人失去联系。\n望知情好心人提供线索，家人焦急等待，定有重谢。',
+      contact: '陈卫东',
+      phone: '0739-82190xx',
+      author: 'system',
+      builtin: true
+    },
+    {
+      id: '404',
+      name: '李志勇',
+      gender: '男',
+      birth: '1985年6月14日',
+      missingTime: '2008年11月24日',
+      publishedAt: '2008-11-25 14:11',
+      views: 46,
+      photo: '',
+      content: '李志勇，男，一九八五年六月十四日生，雾溪县长岭镇人，身高约172厘米。\n二〇〇八年十一月二十四日晚在县客运站附近失去联系，至今未归。\n有知其下落者，请与联系人联系，必有重谢。',
+      contact: '李长贵',
+      phone: '137862411xx',
+      author: 'system',
+      builtin: true
+    },
+    {
+      id: '403',
+      name: '郭二妹',
+      gender: '女',
+      birth: '1942年8月20日',
+      missingTime: '2008年11月24日',
+      publishedAt: '2008-11-25 14:02',
+      views: 53,
+      photo: '',
+      content: '郭二妹，女，一九四二年八月二十日生，雾溪县西溪乡人，年迈耳背，穿着藏青色布衫。\n二〇〇八年十一月二十四日下午于村口走失，至今未找到。\n恳请周边乡亲帮忙留意，如有线索请速与家属联系。',
+      contact: '郭大强',
+      phone: '0739-82933xx',
+      author: 'system',
+      builtin: true
+    }
+  ];
+
+  /* ==================== 云端 API（Cloudflare Worker + D1） ==================== */
+  // 部署 Worker 后，把下一行替换成你的 Worker 地址（不要带末尾斜杠）。
+  var API_BASE = 'https://wuxi-info-api.YOUR-SUBDOMAIN.workers.dev';
+  var API_TOKEN_KEY = 'wx_xr_api_token';
+
+  function getApiToken() {
+    try { return localStorage.getItem(API_TOKEN_KEY) || ''; } catch (e) { return ''; }
+  }
+  function setApiToken(token) {
+    try { if (token) localStorage.setItem(API_TOKEN_KEY, token); else localStorage.removeItem(API_TOKEN_KEY); } catch (e) {}
+  }
+  function apiRequest(path, options) {
+    options = options || {};
+    var headers = Object.assign({ 'Content-Type': 'application/json' }, options.headers || {});
+    var token = getApiToken();
+    if (token) headers.Authorization = 'Bearer ' + token;
+    return fetch(API_BASE + path, Object.assign({}, options, { headers: headers }))
+      .then(function (res) {
+        return res.json().catch(function () { return {}; }).then(function (data) {
+          if (!res.ok || data.success === false) throw new Error(data.error || ('服务器请求失败（' + res.status + '）'));
+          return data;
+        });
+      });
+  }
+  function cloudConfigured() {
+    return API_BASE.indexOf('YOUR-SUBDOMAIN') === -1 && /^https:\/\//.test(API_BASE);
+  }
+  function syncCloudPosts(showError) {
+    if (!cloudConfigured()) return Promise.resolve(false);
+    return apiRequest('/api/posts', { method: 'GET' }).then(function (data) {
+      state.userPosts = Array.isArray(data.posts) ? data.posts : [];
+      saveJSON('posts', state.userPosts);
+      return true;
+    }).catch(function (err) {
+      if (showError) showToast('云端同步失败：' + err.message);
+      return false;
+    });
+  }
+
+  /* ==================== 应用状态 ==================== */
+  var state = {
+    users: loadJSON('users', {}),
+    currentUser: loadJSON('session', null),
+    userPosts: loadJSON('posts', []),
+    viewCounts: loadJSON('views', {}),
+    captchaCode: '',
+    pendingPhotoDataUrl: '',
+    pendingPhotoName: '',
+    confirmDeleteId: null
+  };
+  // 清除旧版仅保存在本机的登录状态；云端登录必须持有服务器会话令牌。
+  if (!getApiToken()) {
+    state.currentUser = null;
+    clearKey('session');
+  }
+
+  /* ==================== 工具函数 ==================== */
+  function escapeHTML(str) {
+    return String(str == null ? '' : str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function formatNow() {
+    var d = new Date();
+    var pad = function (n) { return n < 10 ? '0' + n : String(n); };
+    return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()) + ' ' +
+      pad(d.getHours()) + ':' + pad(d.getMinutes());
+  }
+
+  var toastTimer = null;
+  function showToast(msg) {
+    var box = document.getElementById('toastBox');
+    if (!box) return;
+    box.textContent = msg;
+    box.classList.remove('hidden');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      box.classList.add('hidden');
+    }, 2600);
+  }
+
+  function getAllPosts() {
+    return state.userPosts.concat(BUILTIN_POSTS);
+  }
+
+  function findPostById(id) {
+    var all = getAllPosts();
+    for (var i = 0; i < all.length; i++) {
+      if (String(all[i].id) === String(id)) return all[i];
+    }
+    return null;
+  }
+
+  function nextPostId() {
+    var maxId = 411;
+    var all = getAllPosts();
+    for (var i = 0; i < all.length; i++) {
+      var n = parseInt(all[i].id, 10);
+      if (!isNaN(n) && n > maxId) maxId = n;
+    }
+    return String(maxId + 1);
+  }
+
+  function incrementViewCount(post) {
+    if (!post || !post.id) return 1;
+    var base = Number(post.views) || 1;
+    var extra = Number(state.viewCounts[post.id]) || 0;
+    extra += 1;
+    state.viewCounts[post.id] = extra;
+    saveJSON('views', state.viewCounts);
+    return base + extra - 1;
+  }
+
+  /* ==================== URL 安全 Base64 编解码（用于无数据库跨设备分享） ==================== */
+  function encodeSharePayload(post) {
+    var payload = {
+      id: post.id,
+      n: post.name || '',
+      g: post.gender || '',
+      b: post.birth || '',
+      m: post.missingTime || '',
+      t: post.publishedAt || '',
+      v: post.views || 1,
+      c: post.content || '',
+      k: post.contact || '',
+      p: post.phone || ''
+    };
+    var json = JSON.stringify(payload);
+    var bytes = new TextEncoder().encode(json);
+    var bin = '';
+    for (var i = 0; i < bytes.length; i++) {
+      bin += String.fromCharCode(bytes[i]);
+    }
+    return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+
+  function decodeSharePayload(str) {
+    try {
+      var b64 = str.replace(/-/g, '+').replace(/_/g, '/');
+      while (b64.length % 4) b64 += '=';
+      var bin = atob(b64);
+      var bytes = new Uint8Array(bin.length);
+      for (var i = 0; i < bin.length; i++) {
+        bytes[i] = bin.charCodeAt(i);
+      }
+      var json = new TextDecoder().decode(bytes);
+      var d = JSON.parse(json);
+      return {
+        id: d.id || 'share',
+        name: d.n || '未填写',
+        gender: d.g || '',
+        birth: d.b || '',
+        missingTime: d.m || '',
+        publishedAt: d.t || formatNow(),
+        views: d.v || 1,
+        photo: '',
+        content: d.c || '',
+        contact: d.k || '',
+        phone: d.p || '',
+        shared: true
+      };
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function buildShareUrl(post) {
+    var base = window.location.href.split('#')[0];
+    if (post.builtin) {
+      return base + '#/detail/' + encodeURIComponent(post.id);
+    }
+    return base + '#share=' + encodeSharePayload(post);
+  }
+
+  function copyTextToClipboard(text, onDone) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        onDone(true);
+      }).catch(function () {
+        fallbackCopy(text, onDone);
+      });
+    } else {
+      fallbackCopy(text, onDone);
+    }
+  }
+
+  function fallbackCopy(text, onDone) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      onDone(Boolean(ok));
+    } catch (e) {
+      onDone(false);
+    }
+  }
+
+  /* ==================== 经典 2008 风格验证码绘制 ==================== */
+  function generateCaptchaText() {
+    var chars = '23456789ABCDEFGHJKLMNPQRSTUVWXYZ';
+    var out = '';
+    for (var i = 0; i < 4; i++) {
+      out += chars.charAt(Math.floor(Math.random() * chars.length));
+    }
+    return out;
+  }
+
+  function drawCaptcha(canvas) {
+    if (!canvas) return;
+    var code = generateCaptchaText();
+    state.captchaCode = code;
+    var ctx = canvas.getContext('2d');
+    var w = canvas.width;
+    var h = canvas.height;
+
+    ctx.fillStyle = '#f0ece0';
+    ctx.fillRect(0, 0, w, h);
+
+    // 怀旧斜向网格底纹
+    ctx.strokeStyle = '#d8d0bc';
+    ctx.lineWidth = 1;
+    for (var x = -h; x < w + h; x += 8) {
+      ctx.beginPath();
+      ctx.moveTo(x, 0);
+      ctx.lineTo(x + h, h);
+      ctx.stroke();
+    }
+
+    // 少量干扰线
+    for (var l = 0; l < 3; l++) {
+      ctx.strokeStyle = l % 2 === 0 ? '#b79d86' : '#96a8bc';
+      ctx.beginPath();
+      ctx.moveTo(Math.random() * 14, Math.random() * h);
+      ctx.lineTo(w - Math.random() * 14, Math.random() * h);
+      ctx.stroke();
+    }
+
+    // 绘制4位深棕红色斜体字符
+    var colors = ['#7a2218', '#6b1d14', '#822b1e', '#5d1f16'];
+    for (var i = 0; i < code.length; i++) {
+      ctx.save();
+      var px = 14 + i * 21;
+      var py = 23 + (Math.random() * 4 - 2);
+      var angle = (Math.random() * 0.24 - 0.12);
+      ctx.translate(px, py);
+      ctx.rotate(angle);
+      ctx.font = 'bold italic 20px Georgia, "Times New Roman", serif';
+      ctx.fillStyle = colors[i % colors.length];
+      ctx.fillText(code.charAt(i), 0, 0);
+      ctx.restore();
+    }
+  }
+
+  /* ==================== 顶栏状态与导航高亮 ==================== */
+  function updateUserBar() {
+    var bar = document.getElementById('userStatusBar');
+    if (!bar) return;
+    if (state.currentUser) {
+      bar.innerHTML =
+        '<span class="user-welcome">欢迎您，' + escapeHTML(state.currentUser) + '</span>' +
+        '<a href="#/my">我发布的信息</a>' +
+        '<a href="#/logout" id="logoutLink">退出</a>';
+      var logoutBtn = document.getElementById('logoutLink');
+      if (logoutBtn) {
+        logoutBtn.addEventListener('click', function (e) {
+          e.preventDefault();
+          state.currentUser = null;
+          setApiToken('');
+          clearKey('session');
+          updateUserBar();
+          showToast('已退出登录');
+          navigate('#/');
+        });
+      }
+    } else {
+      bar.innerHTML =
+        '<a href="#/login">会员登录</a>' +
+        '<a href="#/reg">免费注册</a>';
+    }
+  }
+
+  function setBreadcrumb(html) {
+    var el = document.getElementById('breadcrumb');
+    if (el) el.innerHTML = '当前位置：' + html;
+  }
+
+  function setActiveNav(routeKey) {
+    var links = document.querySelectorAll('#mainNav .nav-link');
+    for (var i = 0; i < links.length; i++) {
+      var r = links[i].getAttribute('data-route');
+      if (r === routeKey) {
+        links[i].classList.add('active');
+      } else {
+        links[i].classList.remove('active');
+      }
+    }
+  }
+
+  function navigate(hash) {
+    if (window.location.hash === hash) {
+      renderRoute();
+    } else {
+      window.location.hash = hash;
+    }
+  }
+
+  /* ==================== 各页面渲染 ==================== */
+  function renderListPage(navKey) {
+    setActiveNav(navKey || 'xunren');
+    setBreadcrumb('<a href="#/">首页</a> &gt; 寻人启事');
+    document.title = '寻人启事_雾溪县寻人信息网';
+
+    var posts = getAllPosts();
+    var itemsHtml =
+      '<li class="notice-item notice-item-welfare" data-welfare-safe="1">' +
+        '<div class="notice-title-wrap">' +
+          '<span class="badge-pinned">置顶</span>' +
+          '<a class="notice-link notice-link-welfare" href="#/welfare">宝贝回家寻子网 — 现实公益寻人通道</a>' +
+        '</div>' +
+        '<span class="notice-time notice-time-welfare">现实公益</span>' +
+      '</li>';
+    for (var i = 0; i < posts.length; i++) {
+      var p = posts[i];
+      var badge = p.builtin ? '' : '<span class="badge-new">新</span>';
+      itemsHtml +=
+        '<li class="notice-item">' +
+          '<div class="notice-title-wrap">' +
+            '<a class="notice-link" href="#/detail/' + encodeURIComponent(p.id) + '">寻人启事 ' + escapeHTML(p.name) + '</a>' +
+            badge +
+          '</div>' +
+          '<span class="notice-time">' + escapeHTML(p.publishedAt) + '</span>' +
+        '</li>';
+    }
+
+    var main = document.getElementById('appMain');
+    main.innerHTML =
+      '<div class="section-heading">' +
+        '<span>寻人启事</span>' +
+        '<a class="section-sub-action" href="#/post">+ 发布寻人启事</a>' +
+      '</div>' +
+      '<ul class="notice-list">' + itemsHtml + '</ul>' +
+      '<div class="list-footer">共 ' + posts.length + ' 条寻人信息　第 1 / 1 页</div>';
+  }
+
+  function renderWelfarePage() {
+    setActiveNav('xunren');
+    setBreadcrumb('<a href="#/">首页</a> &gt; <a href="#/xunren">寻人启事</a> &gt; 宝贝回家寻子网（现实公益）');
+    document.title = '宝贝回家寻子网（现实公益）_雾溪县寻人信息网';
+
+    var main = document.getElementById('appMain');
+    main.innerHTML =
+      '<div class="welfare-box" data-welfare-safe="1">' +
+        '<div class="welfare-box-header">【置顶·现实公益】宝贝回家寻子网</div>' +
+        '<div class="welfare-box-body">' +
+          '<p>各位来访的朋友：</p>' +
+          '<p>「雾溪县寻人信息网」是一个致敬《千禧网络怪谈》的虚构复古娱乐页面，站内其他启事均为虚构演绎，与现实人物和事件无关。</p>' +
+          '<p>但屏幕之外，现实世界里确实有很多家庭，正在焦急等待走失的亲人回家。借着这个页面的一点流量，我们在顶部长期留出这条现实公益通道——如果你或身边的人正在寻找失散亲友，或愿意多留意一眼身边的寻亲信息，都可以前往正规公益平台登记或关注：</p>' +
+          '<div class="welfare-channels">' +
+            '<ul>' +
+              
+              '<li><strong>紧急走失求助：</strong>如遇儿童或亲友刚刚走失，请<strong>无需等待 24 小时</strong>，第一时间拨打 <strong>110</strong> 向公安机关报案。</li>' +
+            '</ul>' +
+          '</div>' +
+          '<div class="welfare-cta-row">' +
+            '' +
+            '<a class="classic-btn" href="#/">← 返回寻人启事列表</a>' +
+          '</div>' +
+          '<p class="welfare-wish">愿虚构的故事留在 2008 年的屏幕里，愿现实中每一个走失的人，都能早日平安回家。</p>' +
+          '<p class="welfare-note">说明：本条仅为本站自发提供的免费公益友情引流，与「宝贝回家」无官方合作关系；本站不收集任何真实寻人信息，也不涉及任何募捐。</p>' +
+        '</div>' +
+      '</div>';
+  }
+
+  function renderCategoryEmptyPage(title, navKey) {
+    setActiveNav(navKey);
+    setBreadcrumb('<a href="#/">首页</a> &gt; ' + escapeHTML(title));
+    document.title = title + '_雾溪县寻人信息网';
+
+    var main = document.getElementById('appMain');
+    main.innerHTML =
+      '<div class="section-heading"><span>' + escapeHTML(title) + '</span></div>' +
+      '<div class="empty-state">' +
+        '<p>当前栏目暂无公开' + escapeHTML(title) + '记录。</p>' +
+        '<p><a href="#/post">前往发布信息</a>　|　<a href="#/">返回寻人启事列表</a></p>' +
+      '</div>';
+  }
+
+  function renderContactPage() {
+    setActiveNav('contact');
+    setBreadcrumb('<a href="#/">首页</a> &gt; 联系我们');
+    document.title = '联系我们_雾溪县寻人信息网';
+
+    var main = document.getElementById('appMain');
+    main.innerHTML =
+      '<div class="section-heading"><span>联系我们</span></div>' +
+      '<p>雾溪县寻人信息网为本地公益寻人寻亲信息发布平台，面向公众免费提供寻人启事登记与查询服务。</p>' +
+      '<table class="info-table">' +
+        '<tr><th>网站名称</th><td>雾溪县寻人信息网</td></tr>' +
+        '<tr><th>公益宗旨</th><td>寻人寻亲　公益平台　让每一个人都能回家</td></tr>' +
+        '<tr><th>信息发布</th><td>请先<a href="#/reg">免费注册</a>会员并登录后，在<a href="#/post">发布信息</a>页面填写寻人资料。</td></tr>' +
+        '<tr><th>联系邮箱</th><td>admin@wuxi-xunren.cn</td></tr>' +
+        '<tr><th>地址</th><td>雾溪县城关镇人民路公益服务站</td></tr>' +
+      '</table>';
+  }
+
+  function renderLoginPage(infoMsg) {
+    setActiveNav('post');
+    setBreadcrumb('<a href="#/">首页</a> &gt; 会员登录');
+    document.title = '会员登录_雾溪县寻人信息网';
+
+    var main = document.getElementById('appMain');
+    main.innerHTML =
+      '<div class="form-box">' +
+        '<div class="form-box-header">会员登录</div>' +
+        '<div class="form-box-body">' +
+          (infoMsg ? '<div class="form-info">' + escapeHTML(infoMsg) + '</div>' : '') +
+          '<div class="form-error hidden" id="loginError"></div>' +
+          '<form id="loginForm" novalidate>' +
+            '<div class="form-row">' +
+              '<label class="form-label" for="loginUser">用户名：</label>' +
+              '<div class="form-control-wrap"><input class="classic-input input-md" id="loginUser" type="text" autocomplete="username"></div>' +
+            '</div>' +
+            '<div class="form-row">' +
+              '<label class="form-label" for="loginPass">密　码：</label>' +
+              '<div class="form-control-wrap"><input class="classic-input input-md" id="loginPass" type="password" autocomplete="current-password"></div>' +
+            '</div>' +
+            '<div class="form-row">' +
+              '<span class="form-label"></span>' +
+              '<div class="form-control-wrap">' +
+                '<button class="classic-btn" type="submit">登 录</button>' +
+                '<a class="inline-link-action" href="#/reg">还没有账号？免费注册</a>' +
+              '</div>' +
+            '</div>' +
+          '</form>' +
+        '</div>' +
+      '</div>' +
+      '<div class="form-note-below">发布寻人信息须先登录。</div>';
+
+    var form = document.getElementById('loginForm');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var u = (document.getElementById('loginUser').value || '').trim();
+      var p = document.getElementById('loginPass').value || '';
+      var errEl = document.getElementById('loginError');
+      if (!u || !p) {
+        errEl.textContent = '请输入用户名和密码。';
+        errEl.classList.remove('hidden');
+        return;
+      }
+      if (!cloudConfigured()) {
+        errEl.textContent = '服务器尚未配置：请先部署 Worker，并填写页面顶部的 API_BASE。';
+        errEl.classList.remove('hidden');
+        return;
+      }
+      var submitBtn = form.querySelector('button[type="submit"]');
+      submitBtn.disabled = true;
+      apiRequest('/api/login', { method: 'POST', body: JSON.stringify({ username: u, password: p }) })
+        .then(function (data) {
+          setApiToken(data.token);
+          state.currentUser = data.username;
+          saveJSON('session', data.username);
+          updateUserBar();
+          return syncCloudPosts(false);
+        }).then(function () {
+          showToast('登录成功，欢迎您，' + u);
+          navigate('#/post');
+        }).catch(function (err) {
+          errEl.textContent = err.message || '登录失败，请检查账号密码和服务器配置。';
+          errEl.classList.remove('hidden');
+        }).finally(function () { submitBtn.disabled = false; });
+    });
+  }
+
+  function renderRegisterPage() {
+    setActiveNav('post');
+    setBreadcrumb('<a href="#/">首页</a> &gt; 会员注册');
+    document.title = '会员注册_雾溪县寻人信息网';
+
+    var main = document.getElementById('appMain');
+    main.innerHTML =
+      '<div class="form-box">' +
+        '<div class="form-box-header">会员注册</div>' +
+        '<div class="form-box-body">' +
+          '<div class="form-error hidden" id="regError"></div>' +
+          '<form id="regForm" novalidate>' +
+            '<div class="form-row">' +
+              '<label class="form-label" for="regUser">用户名：</label>' +
+              '<div class="form-control-wrap"><input class="classic-input input-md" id="regUser" type="text" autocomplete="username"></div>' +
+            '</div>' +
+            '<div class="form-row">' +
+              '<label class="form-label" for="regPass">密　码：</label>' +
+              '<div class="form-control-wrap"><input class="classic-input input-md" id="regPass" type="password" autocomplete="new-password"></div>' +
+            '</div>' +
+            '<div class="form-row">' +
+              '<label class="form-label" for="regPass2">确认密码：</label>' +
+              '<div class="form-control-wrap"><input class="classic-input input-md" id="regPass2" type="password" autocomplete="new-password"></div>' +
+            '</div>' +
+            '<div class="form-row">' +
+              '<label class="form-label" for="regCaptcha">验证码：</label>' +
+              '<div class="form-control-wrap">' +
+                '<div class="captcha-row">' +
+                  '<input class="classic-input input-sm" id="regCaptcha" type="text" maxlength="6" autocomplete="off">' +
+                  '<canvas class="captcha-canvas" id="captchaCanvas" width="104" height="32" title="点击更换验证码"></canvas>' +
+                  '<span class="captcha-hint">看不清？点击图片刷新</span>' +
+                '</div>' +
+              '</div>' +
+            '</div>' +
+            '<div class="form-row">' +
+              '<span class="form-label"></span>' +
+              '<div class="form-control-wrap">' +
+                '<button class="classic-btn" type="submit">注 册</button>' +
+                '<a class="inline-link-action" href="#/login">已有账号？返回登录</a>' +
+              '</div>' +
+            '</div>' +
+          '</form>' +
+        '</div>' +
+      '</div>';
+
+    var canvas = document.getElementById('captchaCanvas');
+    drawCaptcha(canvas);
+    canvas.addEventListener('click', function () {
+      drawCaptcha(canvas);
+    });
+
+    var form = document.getElementById('regForm');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var u = (document.getElementById('regUser').value || '').trim();
+      var p1 = document.getElementById('regPass').value || '';
+      var p2 = document.getElementById('regPass2').value || '';
+      var cap = (document.getElementById('regCaptcha').value || '').trim().toUpperCase();
+      var errEl = document.getElementById('regError');
+      if (!u) { errEl.textContent = '请输入用户名。'; errEl.classList.remove('hidden'); return; }
+      if (u.length < 2 || u.length > 24) { errEl.textContent = '用户名长度须为 2 至 24 个字符。'; errEl.classList.remove('hidden'); return; }
+      if (p1.length < 8) { errEl.textContent = '密码至少需要 8 位。'; errEl.classList.remove('hidden'); return; }
+      if (p1 !== p2) { errEl.textContent = '两次输入的密码不一致，请重新输入。'; errEl.classList.remove('hidden'); return; }
+      if (!cap || cap !== state.captchaCode) {
+        errEl.textContent = '验证码错误，请重新输入。'; errEl.classList.remove('hidden');
+        document.getElementById('regCaptcha').value = ''; drawCaptcha(canvas); return;
+      }
+      if (!cloudConfigured()) { errEl.textContent = '服务器尚未配置：请先部署 Worker，并填写页面顶部的 API_BASE。'; errEl.classList.remove('hidden'); return; }
+      var submitBtn = form.querySelector('button[type="submit"]');
+      submitBtn.disabled = true;
+      apiRequest('/api/register', { method: 'POST', body: JSON.stringify({ username: u, password: p1 }) })
+        .then(function (data) {
+          setApiToken(data.token);
+          state.currentUser = data.username;
+          saveJSON('session', data.username);
+          updateUserBar();
+          main.innerHTML = '<div class="redirect-box"><div>注册成功，正在为您登录……</div><div class="redirect-sub">即将自动进入发布信息页面</div></div>';
+          setTimeout(function () { navigate('#/post'); }, 900);
+        }).catch(function (err) {
+          errEl.textContent = err.message || '注册失败，请稍后重试。';
+          errEl.classList.remove('hidden');
+        }).finally(function () { submitBtn.disabled = false; });
+    });
+  }
+
+  function renderPostPage() {
+    if (!state.currentUser) {
+      renderLoginPage('发布寻人信息须先登录。');
+      return;
+    }
+
+    setActiveNav('post');
+    setBreadcrumb('<a href="#/">首页</a> &gt; 发布信息');
+    document.title = '发布寻人启事_雾溪县寻人信息网';
+    state.pendingPhotoDataUrl = '';
+    state.pendingPhotoName = '';
+
+    var main = document.getElementById('appMain');
+    main.innerHTML =
+      '<div class="form-box">' +
+        '<div class="form-box-header">发布寻人启事</div>' +
+        '<div class="form-box-body">' +
+          '<div class="form-error hidden" id="postError"></div>' +
+          '<form id="postForm" novalidate>' +
+            '<div class="form-row">' +
+              '<label class="form-label" for="pName">姓　　名：</label>' +
+              '<div class="form-control-wrap"><input class="classic-input input-md" id="pName" type="text"></div>' +
+            '</div>' +
+            '<div class="form-row">' +
+              '<label class="form-label" for="pGender">性　　别：</label>' +
+              '<div class="form-control-wrap"><input class="classic-input input-xs" id="pGender" type="text" placeholder="男/女"></div>' +
+            '</div>' +
+            '<div class="form-row">' +
+              '<label class="form-label" for="pBirth">出生日期：</label>' +
+              '<div class="form-control-wrap"><input class="classic-input input-md" id="pBirth" type="text" placeholder="如：1987年6月2日"></div>' +
+            '</div>' +
+            '<div class="form-row">' +
+              '<label class="form-label" for="pMissing">失踪时间：</label>' +
+              '<div class="form-control-wrap"><input class="classic-input input-md" id="pMissing" type="text" placeholder="如：2008年11月29日"></div>' +
+            '</div>' +
+            '<div class="form-row">' +
+              '<label class="form-label" for="pPhotoName">照　　片：</label>' +
+              '<div class="form-control-wrap">' +
+                '<div class="file-row">' +
+                  '<input class="classic-input file-display" id="pPhotoName" type="text" readonly placeholder="未选择文件（可选）">' +
+                  '<button class="classic-btn" type="button" id="browsePhotoBtn">浏览...</button>' +
+                  '<input class="hidden" id="pPhotoFile" type="file" accept="image/*">' +
+                '</div>' +
+                '<div class="photo-preview-mini hidden" id="photoPreviewWrap">' +
+                  '<img id="photoPreviewImg" alt="照片预览">' +
+                  '<button class="classic-btn classic-btn-danger" type="button" id="clearPhotoBtn">移除照片</button>' +
+                '</div>' +
+              '</div>' +
+            '</div>' +
+            '<div class="form-row">' +
+              '<label class="form-label" for="pContent">详细情况：</label>' +
+              '<div class="form-control-wrap">' +
+                '<div class="post-warning-red">纯属娱乐，禁止滥用！</div>' +
+                '<textarea class="classic-textarea" id="pContent" placeholder="纯属娱乐，禁止滥用！（请填写走失人员籍贯、体貌特征、失踪经过等详细情况）"></textarea>' +
+              '</div>' +
+            '</div>' +
+            '<div class="form-row">' +
+              '<label class="form-label" for="pContact">联 系 人：</label>' +
+              '<div class="form-control-wrap"><input class="classic-input input-md" id="pContact" type="text"></div>' +
+            '</div>' +
+            '<div class="form-row">' +
+              '<label class="form-label" for="pPhone">联系电话：</label>' +
+              '<div class="form-control-wrap"><input class="classic-input input-md" id="pPhone" type="text"></div>' +
+            '</div>' +
+            '<div class="form-row">' +
+              '<span class="form-label"></span>' +
+              '<div class="form-control-wrap"><label><input id="fictionalConfirm" type="checkbox"> 我确认本条内容为虚构演绎，不包含真实人物资料、真实联系方式或真实照片。</label></div>' +
+            '</div>' +
+            '<div class="form-row">' +
+              '<span class="form-label"></span>' +
+              '<div class="form-control-wrap">' +
+                '<button class="classic-btn" type="submit">发 布</button>' +
+              '</div>' +
+            '</div>' +
+          '</form>' +
+        '</div>' +
+      '</div>';
+
+    var browseBtn = document.getElementById('browsePhotoBtn');
+    var fileInput = document.getElementById('pPhotoFile');
+    var photoNameInput = document.getElementById('pPhotoName');
+    var previewWrap = document.getElementById('photoPreviewWrap');
+    var previewImg = document.getElementById('photoPreviewImg');
+    var clearPhotoBtn = document.getElementById('clearPhotoBtn');
+
+    browseBtn.addEventListener('click', function () {
+      fileInput.click();
+    });
+
+    fileInput.addEventListener('change', function () {
+      var file = fileInput.files && fileInput.files[0];
+      if (!file) return;
+      photoNameInput.value = file.name;
+      state.pendingPhotoName = file.name;
+
+      var reader = new FileReader();
+      reader.onload = function (ev) {
+        var img = new Image();
+        img.onload = function () {
+          var maxW = 240;
+          var maxH = 300;
+          var ratio = Math.min(maxW / img.width, maxH / img.height, 1);
+          var c = document.createElement('canvas');
+          c.width = Math.round(img.width * ratio);
+          c.height = Math.round(img.height * ratio);
+          c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+          state.pendingPhotoDataUrl = c.toDataURL('image/jpeg', 0.78);
+          previewImg.src = state.pendingPhotoDataUrl;
+          previewWrap.classList.remove('hidden');
+        };
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    });
+
+    clearPhotoBtn.addEventListener('click', function () {
+      state.pendingPhotoDataUrl = '';
+      state.pendingPhotoName = '';
+      fileInput.value = '';
+      photoNameInput.value = '';
+      previewWrap.classList.add('hidden');
+    });
+
+    var form = document.getElementById('postForm');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = (document.getElementById('pName').value || '').trim();
+      var gender = (document.getElementById('pGender').value || '').trim();
+      var birth = (document.getElementById('pBirth').value || '').trim();
+      var missingTime = (document.getElementById('pMissing').value || '').trim();
+      var content = (document.getElementById('pContent').value || '').trim();
+      var contact = (document.getElementById('pContact').value || '').trim();
+      var phone = (document.getElementById('pPhone').value || '').trim();
+      var errEl = document.getElementById('postError');
+
+      if (!name) {
+        errEl.textContent = '请填写走失人员姓名。';
+        errEl.classList.remove('hidden');
+        return;
+      }
+
+      if (!content) {
+        var parts = [name];
+        if (gender) parts.push(gender);
+        if (birth) parts.push(birth + '生');
+        var line1 = parts.join('，') + '。';
+        var line2 = missingTime
+          ? (missingTime + '起与家人朋友失去联系。')
+          : '近日与家人朋友失去联系。';
+        var line3 = '有知其下落者，请与联系人联系，必有重谢。';
+        content = line1 + '\n' + line2 + '\n' + line3;
+      }
+
+      if (!document.getElementById('fictionalConfirm').checked) {
+        errEl.textContent = '请先确认内容完全虚构，不含真实个人信息。';
+        errEl.classList.remove('hidden');
+        return;
+      }
+      if (!cloudConfigured()) {
+        errEl.textContent = '云端服务器尚未配置，请先填写 API_BASE 并部署 Worker。';
+        errEl.classList.remove('hidden');
+        return;
+      }
+      var newPost = {
+        name: name, gender: gender, birth: birth, missingTime: missingTime,
+        publishedAt: formatNow(), views: 1, photo: state.pendingPhotoDataUrl || '',
+        content: content, contact: contact || '虚构联系人', phone: phone,
+        fictionalConfirmed: true
+      };
+      var submitBtn = form.querySelector('button[type="submit"]');
+      submitBtn.disabled = true;
+      apiRequest('/api/posts', { method: 'POST', body: JSON.stringify(newPost) })
+        .then(function (data) {
+          state.userPosts.unshift(data.post);
+          saveJSON('posts', state.userPosts);
+          showToast('信息已发布并同步到云端');
+          navigate('#/detail/' + encodeURIComponent(data.post.id));
+        }).catch(function (err) {
+          errEl.textContent = err.message || '发布失败，请检查网络后重试。';
+          errEl.classList.remove('hidden');
+        }).finally(function () { submitBtn.disabled = false; });
+    });
+  }
+
+  function renderMyPostsPage() {
+    if (!state.currentUser) {
+      renderLoginPage('请先登录后查看您发布的信息。');
+      return;
+    }
+
+    setActiveNav('post');
+    setBreadcrumb('<a href="#/">首页</a> &gt; 我发布的信息');
+    document.title = '我发布的信息_雾溪县寻人信息网';
+
+    var mine = state.userPosts.filter(function (p) {
+      return p.author === state.currentUser;
+    });
+
+    var main = document.getElementById('appMain');
+    if (mine.length === 0) {
+      main.innerHTML =
+        '<div class="section-heading"><span>我发布的信息</span></div>' +
+        '<div class="empty-state">' +
+          '<p>您还没有发布过寻人信息。</p>' +
+          '<p><a href="#/post">立即发布寻人启事</a></p>' +
+        '</div>';
+      return;
+    }
+
+    var rows = '';
+    for (var i = 0; i < mine.length; i++) {
+      var p = mine[i];
+      var isConfirming = state.confirmDeleteId === p.id;
+      rows +=
+        '<tr>' +
+          '<td><a href="#/detail/' + encodeURIComponent(p.id) + '">寻人启事 ' + escapeHTML(p.name) + '</a></td>' +
+          '<td>' + escapeHTML(p.publishedAt) + '</td>' +
+          '<td>' +
+            '<div class="my-actions">' +
+              '<a href="#/detail/' + encodeURIComponent(p.id) + '">查看</a>' +
+              (isConfirming
+                ? '<button class="classic-btn classic-btn-danger" type="button" data-confirm-del="' + escapeHTML(p.id) + '">确认删除</button>' +
+                  '<button class="classic-btn" type="button" style="padding:3px 8px;font-size:12px;" data-cancel-del="1">取消</button>'
+                : '<button class="classic-btn classic-btn-danger" type="button" data-ask-del="' + escapeHTML(p.id) + '">删除</button>') +
+            '</div>' +
+          '</td>' +
+        '</tr>';
+    }
+
+    main.innerHTML =
+      '<div class="section-heading">' +
+        '<span>我发布的信息</span>' +
+        '<a class="section-sub-action" href="#/post">+ 继续发布</a>' +
+      '</div>' +
+      '<table class="my-table">' +
+        '<thead><tr><th>信息标题</th><th style="width:155px;">发布时间</th><th style="width:150px;">操作</th></tr></thead>' +
+        '<tbody>' + rows + '</tbody>' +
+      '</table>';
+
+    main.querySelectorAll('[data-ask-del]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        state.confirmDeleteId = btn.getAttribute('data-ask-del');
+        renderMyPostsPage();
+      });
+    });
+    main.querySelectorAll('[data-cancel-del]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        state.confirmDeleteId = null;
+        renderMyPostsPage();
+      });
+    });
+    main.querySelectorAll('[data-confirm-del]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var delId = btn.getAttribute('data-confirm-del');
+        apiRequest('/api/posts/' + encodeURIComponent(delId), { method: 'DELETE' })
+          .then(function () {
+            state.userPosts = state.userPosts.filter(function (item) { return item.id !== delId; });
+            state.confirmDeleteId = null;
+            saveJSON('posts', state.userPosts);
+            showToast('已从云端删除该条信息');
+            renderMyPostsPage();
+          }).catch(function (err) { showToast('删除失败：' + err.message); });
+      });
+    });
+  }
+
+  function wrapCanvasText(ctx, str, maxWidth, firstLineIndent) {
+    var lines = [];
+    var indent = firstLineIndent || '';
+    var current = indent;
+    for (var i = 0; i < str.length; i++) {
+      var ch = str.charAt(i);
+      var testLine = current + ch;
+      if (ctx.measureText(testLine).width > maxWidth && current !== '' && current !== indent) {
+        lines.push(current);
+        current = ch;
+      } else {
+        current = testLine;
+      }
+    }
+    if (current) {
+      lines.push(current);
+    }
+    return lines;
+  }
+
+  function generateSharePoster(post, views, dateOnly, onComplete) {
+    var isGlitched = (typeof easterEggActive !== 'undefined' && easterEggActive);
+    function tx(s) {
+      return isGlitched ? toMojibake(String(s || '')) : String(s || '');
+    }
+    var W = 750;
+    var scale = 2;
+    var padX = 44;
+    var photoW = 148;
+    var photoH = 192;
+    var bodyX = padX + photoW + 26;
+    var bodyMaxW = W - bodyX - padX;
+    var lineH = 30;
+    var fontBody = '17px SimSun, "Songti SC", "Noto Serif SC", serif';
+    var fontBold = 'bold 17px SimSun, "Songti SC", "Noto Serif SC", serif';
+
+    // Pre-measure wrapped paragraphs
+    var measureCanvas = document.createElement('canvas');
+    var mCtx = measureCanvas.getContext('2d');
+    mCtx.font = fontBody;
+
+    var rawParagraphs = String(post.content || '').split(/\r?\n/);
+    var wrappedBlocks = [];
+    var totalTextLines = 0;
+    for (var i = 0; i < rawParagraphs.length; i++) {
+      var pText = rawParagraphs[i].trim();
+      if (!pText) continue;
+      var wrapped = wrapCanvasText(mCtx, tx(pText), bodyMaxW, '　　');
+      wrappedBlocks.push(wrapped);
+      totalTextLines += wrapped.length;
+    }
+    if (wrappedBlocks.length === 0) {
+      wrappedBlocks.push(['　　' + tx('暂无详细说明。')]);
+      totalTextLines = 1;
+    }
+
+    var textBlockH = totalTextLines * lineH + Math.max(0, wrappedBlocks.length - 1) * 10;
+    var mainAreaH = Math.max(photoH, textBlockH);
+
+    // Vertical layout coordinates
+    var headerH = 92;
+    var titleY = headerH + 54;
+    var metaY = titleY + 34;
+    var dividerY = metaY + 18;
+    var mainTopY = dividerY + 26;
+    var tableTopY = mainTopY + mainAreaH + 28;
+    var tableRowH = 42;
+    var tableH = tableRowH * 2;
+    var signY = tableTopY + tableH + 34;
+    var footerBoxY = signY + 38;
+    var footerBoxH = 88;
+    var H = footerBoxY + footerBoxH + 28;
+
+    function drawAll(loadedImg) {
+      var canvas = document.createElement('canvas');
+      canvas.width = W * scale;
+      canvas.height = H * scale;
+      var ctx = canvas.getContext('2d');
+      ctx.scale(scale, scale);
+
+      // Background
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, W, H);
+
+      // Outer subtle border
+      ctx.strokeStyle = '#c5d6e8';
+      ctx.lineWidth = 2;
+      ctx.strokeRect(1, 1, W - 2, H - 2);
+
+      // Top 2008 deep blue banner
+      var grad = ctx.createLinearGradient(0, 0, 0, headerH);
+      grad.addColorStop(0, '#1f5a9a');
+      grad.addColorStop(1, '#123d70');
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, W, headerH);
+
+      ctx.fillStyle = '#0c2b52';
+      ctx.fillRect(0, headerH - 3, W, 3);
+
+      ctx.fillStyle = '#ffffff';
+      ctx.font = 'bold 30px SimSun, "Songti SC", "Noto Serif SC", serif';
+      ctx.textAlign = 'left';
+      ctx.textBaseline = 'alphabetic';
+      ctx.fillText(tx('雾溪县寻人信息网'), padX, 46);
+
+      ctx.fillStyle = '#cfe0f5';
+      ctx.font = '14px SimSun, "Songti SC", "Noto Serif SC", serif';
+      ctx.fillText(tx('寻人寻亲　公益平台　让每一个人早日回家'), padX, 74);
+
+      // Classic red title
+      ctx.fillStyle = '#cc0000';
+      ctx.font = 'bold 30px SimSun, "Songti SC", "Noto Serif SC", serif';
+      ctx.textAlign = 'center';
+      ctx.fillText(tx('寻人启事'), W / 2, titleY);
+
+      // Meta row
+      ctx.fillStyle = '#666666';
+      ctx.font = '14px SimSun, "Songti SC", "Noto Serif SC", serif';
+      ctx.fillText(tx('发布时间：') + (post.publishedAt || '') + '　　' + tx('浏览次数：') + String(views), W / 2, metaY);
+
+      // Dotted divider
+      ctx.save();
+      ctx.strokeStyle = '#cccccc';
+      ctx.lineWidth = 1;
+      ctx.setLineDash([3, 3]);
+      ctx.beginPath();
+      ctx.moveTo(padX, dividerY);
+      ctx.lineTo(W - padX, dividerY);
+      ctx.stroke();
+      ctx.restore();
+
+      // Photo box
+      ctx.fillStyle = '#f7f7f7';
+      ctx.fillRect(padX, mainTopY, photoW, photoH);
+      ctx.strokeStyle = '#cccccc';
+      ctx.lineWidth = 1;
+      ctx.strokeRect(padX, mainTopY, photoW, photoH);
+
+      if (loadedImg && loadedImg.width > 0 && loadedImg.height > 0) {
+        var imgRatio = loadedImg.width / loadedImg.height;
+        var boxRatio = photoW / photoH;
+        var sx = 0, sy = 0, sw = loadedImg.width, sh = loadedImg.height;
+        if (imgRatio > boxRatio) {
+          sw = loadedImg.height * boxRatio;
+          sx = (loadedImg.width - sw) / 2;
+        } else {
+          sh = loadedImg.width / boxRatio;
+          sy = (loadedImg.height - sh) / 2;
+        }
+        ctx.save();
+        ctx.beginPath();
+        ctx.rect(padX + 1, mainTopY + 1, photoW - 2, photoH - 2);
+        ctx.clip();
+        ctx.drawImage(loadedImg, sx, sy, sw, sh, padX + 1, mainTopY + 1, photoW - 2, photoH - 2);
+        ctx.restore();
+      } else {
+        ctx.fillStyle = '#999999';
+        ctx.font = '15px SimSun, "Songti SC", "Noto Serif SC", serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(tx('暂无照片'), padX + photoW / 2, mainTopY + photoH / 2);
+      }
+
+      // Body paragraphs
+      ctx.fillStyle = '#222222';
+      ctx.font = fontBody;
+      ctx.textAlign = 'left';
+      ctx.textBaseline = 'top';
+      var curY = mainTopY + 2;
+      for (var b = 0; b < wrappedBlocks.length; b++) {
+        var block = wrappedBlocks[b];
+        for (var l = 0; l < block.length; l++) {
+          ctx.fillText(block[l], bodyX, curY);
+          curY += lineH;
+        }
+        curY += 10;
+      }
+
+      // Contact table
+      var tableW = W - padX * 2;
+      var labelColW = 136;
+      ctx.strokeStyle = '#c9d8e8';
+      ctx.lineWidth = 1;
+
+      // Row 1
+      ctx.fillStyle = '#eef4fb';
+      ctx.fillRect(padX, tableTopY, labelColW, tableRowH);
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(padX + labelColW, tableTopY, tableW - labelColW, tableRowH);
+      ctx.strokeRect(padX, tableTopY, labelColW, tableRowH);
+      ctx.strokeRect(padX + labelColW, tableTopY, tableW - labelColW, tableRowH);
+
+      // Row 2
+      ctx.fillStyle = '#eef4fb';
+      ctx.fillRect(padX, tableTopY + tableRowH, labelColW, tableRowH);
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(padX + labelColW, tableTopY + tableRowH, tableW - labelColW, tableRowH);
+      ctx.strokeRect(padX, tableTopY + tableRowH, labelColW, tableRowH);
+      ctx.strokeRect(padX + labelColW, tableTopY + tableRowH, tableW - labelColW, tableRowH);
+
+      ctx.textBaseline = 'middle';
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#245588';
+      ctx.font = fontBold;
+      ctx.fillText(tx('联系人'), padX + labelColW / 2, tableTopY + tableRowH / 2);
+      ctx.fillText(tx('联系电话'), padX + labelColW / 2, tableTopY + tableRowH + tableRowH / 2);
+
+      ctx.textAlign = 'left';
+      ctx.fillStyle = '#222222';
+      ctx.font = fontBody;
+      ctx.fillText(tx(post.contact || ''), padX + labelColW + 16, tableTopY + tableRowH / 2);
+      ctx.fillText(tx(post.phone || ''), padX + labelColW + 16, tableTopY + tableRowH + tableRowH / 2);
+
+      // Signature
+      ctx.textAlign = 'right';
+      ctx.textBaseline = 'alphabetic';
+      ctx.fillStyle = '#333333';
+      ctx.font = '15px SimSun, "Songti SC", "Noto Serif SC", serif';
+      ctx.fillText(tx('雾溪县寻人信息网') + '　' + String(dateOnly || ''), W - padX, signY);
+
+      // Footer website URL + red disclaimer box
+      ctx.fillStyle = '#f2f7fc';
+      ctx.fillRect(padX, footerBoxY, tableW, footerBoxH);
+      ctx.strokeStyle = '#c5d7ea';
+      ctx.lineWidth = 1;
+      ctx.strokeRect(padX, footerBoxY, tableW, footerBoxH);
+
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillStyle = '#164a84';
+      ctx.font = 'bold 16px Arial, SimSun, sans-serif';
+      ctx.fillText('雾溪县寻人信息网：https://wxxr.netlify.app/', W / 2, footerBoxY + 30);
+
+      ctx.fillStyle = '#e2ebf5';
+      ctx.font = '12px SimSun, "Songti SC", "Noto Serif SC", serif';
+      ctx.fillText('纯属娱乐，虚构演绎，与任何现实人物或事件无关', W / 2, footerBoxY + 62);
+
+      try {
+        onComplete(canvas.toDataURL('image/png'));
+      } catch (e) {
+        onComplete('');
+      }
+    }
+
+    if (post.photo) {
+      var img = new Image();
+      img.onload = function () { drawAll(img); };
+      img.onerror = function () { drawAll(null); };
+      img.src = post.photo;
+    } else {
+      drawAll(null);
+    }
+  }
+
+  function renderDetailPage(post) {
+    setActiveNav('xunren');
+    setBreadcrumb('<a href="#/">首页</a> &gt; <a href="#/xunren">寻人启事</a> &gt; 正文');
+
+    var main = document.getElementById('appMain');
+    if (!post) {
+      document.title = '信息不存在_雾溪县寻人信息网';
+      main.innerHTML =
+        '<div class="empty-state">' +
+          '<p>未找到该条寻人启事，可能已被删除或链接已失效。</p>' +
+          '<p><a href="#/">返回首页列表</a></p>' +
+        '</div>';
+      return;
+    }
+
+    document.title = '寻人启事 ' + post.name + '_雾溪县寻人信息网';
+    var views = post.shared ? (post.views || 1) : incrementViewCount(post);
+
+    var paragraphs = String(post.content || '').split(/\r?\n/);
+    var bodyHtml = '';
+    for (var i = 0; i < paragraphs.length; i++) {
+      var line = paragraphs[i].trim();
+      if (line) {
+        bodyHtml += '<p>' + escapeHTML(line) + '</p>';
+      }
+    }
+
+    var photoHtml = post.photo
+      ? '<img src="' + post.photo + '" alt="' + escapeHTML(post.name) + '照片">'
+      : '<span>暂无照片</span>';
+
+    var dateOnly = (post.publishedAt || '').split(' ')[0] || '2008-11-29';
+
+    main.innerHTML =
+      '<article class="detail-wrap">' +
+        '<h2 class="detail-title">寻人启事</h2>' +
+        '<div class="detail-meta">' +
+          '<span>发布时间：' + escapeHTML(post.publishedAt) + '</span>' +
+          '<span>浏览次数：' + escapeHTML(views) + '</span>' +
+        '</div>' +
+        '<div class="detail-main">' +
+          '<div class="detail-photo-box">' + photoHtml + '</div>' +
+          '<div class="detail-body">' + bodyHtml + '</div>' +
+        '</div>' +
+        '<table class="contact-table">' +
+          '<tr><th>联系人</th><td>' + escapeHTML(post.contact || '') + '</td></tr>' +
+          '<tr><th>联系电话</th><td>' + escapeHTML(post.phone || '') + '</td></tr>' +
+        '</table>' +
+        '<div class="detail-actions">' +
+          '<div class="detail-actions-left">' +
+            '<button class="classic-btn classic-btn-primary" type="button" id="sharePageBtn">分享此页（复制链接发给朋友）</button>' +
+            '<button class="classic-btn classic-btn-primary" type="button" id="shareImageBtn">生成图片分享</button>' +
+            '' +
+            '<a class="classic-btn" href="#/">返回列表</a>' +
+          '</div>' +
+          '<span style="font-size:12px;color:#666666;">可复制链接或生成带网址图片发给微信/QQ好友</span>' +
+        '</div>' +
+        '<div class="share-feedback hidden" id="shareFeedback">' +
+          '<div id="shareFeedbackMsg">链接已复制到剪贴板，可直接粘贴发送给朋友：</div>' +
+          '<div class="share-url-box">' +
+            '<input class="share-url-input" id="shareUrlInput" type="text" readonly>' +
+            '<button class="classic-btn" type="button" id="reCopyBtn" style="padding:3px 10px;font-size:12px;">再次复制</button>' +
+          '</div>' +
+        '</div>' +
+        '<div class="share-image-panel hidden" id="shareImagePanel">' +
+          '<div class="share-image-head">' +
+            '<span>分享图片已生成（手机端可长按图片保存，电脑端可点击下载或右键保存）</span>' +
+            '<div class="share-image-btns">' +
+              '<a class="classic-btn classic-btn-primary" id="downloadShareImgBtn" download="寻人启事.png" style="padding:3px 12px;font-size:12px;">下载图片（PNG）</a>' +
+              '<button class="classic-btn" type="button" id="closeShareImgBtn" style="padding:3px 10px;font-size:12px;">收起</button>' +
+            '</div>' +
+          '</div>' +
+          '<div class="share-image-preview-wrap">' +
+            '<img id="sharePreviewImg" alt="寻人启事分享图片">' +
+          '</div>' +
+        '</div>' +
+        '<div class="detail-sign">' +
+          '<span>雾溪县寻人信息网</span>' +
+          '<span>' + escapeHTML(dateOnly) + '</span>' +
+        '</div>' +
+      '</article>';
+
+    var shareBtn = document.getElementById('sharePageBtn');
+    var feedbackBox = document.getElementById('shareFeedback');
+    var feedbackMsg = document.getElementById('shareFeedbackMsg');
+    var urlInput = document.getElementById('shareUrlInput');
+    var reCopyBtn = document.getElementById('reCopyBtn');
+
+    function triggerShareCopy() {
+      var shareUrl = buildShareUrl(post);
+      urlInput.value = shareUrl;
+      feedbackBox.classList.remove('hidden');
+
+      var photoNote = (!post.builtin && post.photo)
+        ? '（注：为避免分享链接过长，自定义上传的图片仅保存在本地，分享页将保留完整文字内容）'
+        : '';
+
+      copyTextToClipboard(shareUrl, function (ok) {
+        if (ok) {
+          feedbackMsg.textContent = '链接已复制到剪贴板，可直接发给朋友打开查看！' + photoNote;
+          showToast('分享链接已复制');
+        } else {
+          feedbackMsg.textContent = '请全选下方链接手动复制发给朋友：' + photoNote;
+          urlInput.focus();
+          urlInput.select();
+        }
+      });
+    }
+
+    shareBtn.addEventListener('click', triggerShareCopy);
+    reCopyBtn.addEventListener('click', triggerShareCopy);
+
+    var shareImgBtn = document.getElementById('shareImageBtn');
+    var shareImgPanel = document.getElementById('shareImagePanel');
+    var sharePreviewImg = document.getElementById('sharePreviewImg');
+    var downloadShareImgBtn = document.getElementById('downloadShareImgBtn');
+    var closeShareImgBtn = document.getElementById('closeShareImgBtn');
+
+    shareImgBtn.addEventListener('click', function () {
+      var glitchedNow = (typeof easterEggActive !== 'undefined' && easterEggActive);
+      shareImgBtn.disabled = true;
+      shareImgBtn.textContent = glitchedNow ? toMojibake('正在生成图片…') : '正在生成图片…';
+      generateSharePoster(post, views, dateOnly, function (dataUrl) {
+        var stillGlitched = (typeof easterEggActive !== 'undefined' && easterEggActive);
+        shareImgBtn.disabled = false;
+        shareImgBtn.textContent = stillGlitched ? toMojibake('生成图片分享') : '生成图片分享';
+        if (!dataUrl) {
+          showToast('图片生成失败，请重试');
+          return;
+        }
+        var safeName = String(post.name || '寻人启事').replace(/[\\/:*?"<>|]/g, '');
+        sharePreviewImg.src = dataUrl;
+        downloadShareImgBtn.href = dataUrl;
+        downloadShareImgBtn.setAttribute('download', '寻人启事_' + safeName + '.png');
+        shareImgPanel.classList.remove('hidden');
+        if (stillGlitched && typeof applyMojibakeToTree === 'function') {
+          applyMojibakeToTree(shareImgPanel);
+        }
+        showToast(stillGlitched ? '乱码彩蛋版分享图片已生成' : '分享图片已生成');
+      });
+    });
+
+    closeShareImgBtn.addEventListener('click', function () {
+      shareImgPanel.classList.add('hidden');
+    });
+  }
+
+  /* ==================== 路由调度 ==================== */
+  var floatDockDismissed = false;
+  var floatDockTimer = null;
+  function updateFloatDockVisibility(hash) {
+    var dock = document.getElementById('mobileFloatDock');
+    if (!dock) return;
+    if (floatDockTimer) {
+      clearTimeout(floatDockTimer);
+      floatDockTimer = null;
+    }
+    var isHome = (hash === '#/' || hash === '');
+    if (isHome && !floatDockDismissed) {
+      dock.classList.remove('hidden');
+      dock.classList.remove('retracted');
+      floatDockTimer = setTimeout(function () {
+        floatDockDismissed = true;
+        dock.classList.add('retracted');
+      }, 15000);
+    } else {
+      dock.classList.add('hidden');
+    }
+  }
+
+  function renderRoute() {
+    var hash = window.location.hash || '#/';
+    updateUserBar();
+    updateFloatDockVisibility(hash);
+
+    if (hash.indexOf('#share=') === 0) {
+      var encoded = hash.substring('#share='.length);
+      var sharedPost = decodeSharePayload(encoded);
+      renderDetailPage(sharedPost);
+      return;
+    }
+
+    if (hash.indexOf('#/detail/') === 0) {
+      var id = decodeURIComponent(hash.substring('#/detail/'.length));
+      renderDetailPage(findPostById(id));
+      return;
+    }
+
+    switch (hash) {
+      case '#/':
+      case '':
+        renderListPage('home');
+        break;
+      case '#/xunren':
+        renderListPage('xunren');
+        break;
+      case '#/welfare':
+        renderWelfarePage();
+        break;
+      case '#/xunqin':
+        renderCategoryEmptyPage('寻亲启事', 'xunqin');
+        break;
+      case '#/renling':
+        renderCategoryEmptyPage('认领启事', 'renling');
+        break;
+      case '#/post':
+        renderPostPage();
+        break;
+      case '#/login':
+        renderLoginPage('');
+        break;
+      case '#/reg':
+        renderRegisterPage();
+        break;
+      case '#/my':
+        renderMyPostsPage();
+        break;
+      case '#/contact':
+        renderContactPage();
+        break;
+      default:
+        renderListPage('home');
+        break;
+    }
+  }
+
+  document.getElementById('brandHomeBtn').addEventListener('click', function () {
+    navigate('#/');
+  });
+
+  var closeFloatBtn = document.getElementById('closeFloatBtn');
+  var mobileFloatDock = document.getElementById('mobileFloatDock');
+  if (closeFloatBtn && mobileFloatDock) {
+    closeFloatBtn.addEventListener('click', function () {
+      floatDockDismissed = true;
+      if (floatDockTimer) {
+        clearTimeout(floatDockTimer);
+        floatDockTimer = null;
+      }
+      mobileFloatDock.classList.add('retracted');
+    });
+  }
+
+  /* ==================== 40秒彩蛋（UTF-8 -> GBK 真实乱码） ==================== */
+  var easterEggActive = false;
+  var easterEggDone = false;
+  var pageOpenedAt = Date.now();
+  var origTextMap = new WeakMap();
+  var glitchedNodes = [];
+  var utf8Enc = (typeof TextEncoder !== 'undefined') ? new TextEncoder() : null;
+  var gbkDec = null;
+  try {
+    if (typeof TextDecoder !== 'undefined') {
+      gbkDec = new TextDecoder('gbk', { fatal: false });
+    }
+  } catch (e) {
+    gbkDec = null;
+  }
+
+  function toMojibake(str) {
+    if (!str || !/[\u4e00-\u9fff]/.test(str)) return str;
+    if (utf8Enc && gbkDec) {
+      try {
+        return gbkDec.decode(utf8Enc.encode(str));
+      } catch (e) {}
+    }
+    var fallbackChars = '褰诲簳榛戜簡闆炬邯鍘垮浜轰俊鎭綉';
+    var out = '';
+    for (var i = 0; i < str.length; i++) {
+      var code = str.charCodeAt(i);
+      if (code >= 0x4e00 && code <= 0x9fff) {
+        out += fallbackChars.charAt(code % fallbackChars.length);
+      } else {
+        out += str.charAt(i);
+      }
+    }
+    return out;
+  }
+
+  function applyMojibakeToTree(root) {
+    if (!root) return;
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+    var node;
+    while ((node = walker.nextNode())) {
+      var parent = node.parentNode;
+      if (!parent) continue;
+      var tag = parent.nodeName;
+      if (tag === 'SCRIPT' || tag === 'STYLE' || tag === 'TEXTAREA' || tag === 'INPUT') continue;
+      if (parent.closest && (parent.closest('#easterEggBanner') || parent.closest('#toastBox') || parent.closest('[data-welfare-safe="1"]'))) continue;
+      var val = node.nodeValue;
+      if (!val || !/[\u4e00-\u9fff]/.test(val)) continue;
+      if (!origTextMap.has(node)) {
+        origTextMap.set(node, val);
+        glitchedNodes.push(node);
+      }
+      node.nodeValue = toMojibake(origTextMap.get(node));
+    }
+  }
+
+  function triggerEasterEgg() {
+    if (easterEggActive || easterEggDone) return;
+    easterEggActive = true;
+    var targets = [
+      document.querySelector('.site-header'),
+      document.querySelector('.site-nav'),
+      document.querySelector('.sub-bar'),
+      document.getElementById('appMain'),
+      document.querySelector('.site-footer')
+    ];
+    for (var i = 0; i < targets.length; i++) {
+      applyMojibakeToTree(targets[i]);
+    }
+    var banner = document.getElementById('easterEggBanner');
+    if (banner) banner.classList.remove('hidden');
+  }
+
+  function restoreFromEasterEgg() {
+    if (!easterEggActive) return;
+    easterEggActive = false;
+    easterEggDone = true;
+    for (var i = 0; i < glitchedNodes.length; i++) {
+      var node = glitchedNodes[i];
+      if (origTextMap.has(node)) {
+        node.nodeValue = origTextMap.get(node);
+      }
+    }
+    glitchedNodes = [];
+    var banner = document.getElementById('easterEggBanner');
+    if (banner) banner.classList.add('hidden');
+    renderRoute();
+    showToast('页面编码已恢复正常');
+  }
+
+  var restoreBtn = document.getElementById('restoreMojibakeBtn');
+  if (restoreBtn) {
+    restoreBtn.addEventListener('click', restoreFromEasterEgg);
+  }
+
+  function checkEasterEggElapsed() {
+    if (easterEggActive || easterEggDone) return;
+    if (Date.now() - pageOpenedAt >= 40000) {
+      triggerEasterEgg();
+    }
+  }
+
+  setInterval(checkEasterEggElapsed, 1000);
+  document.addEventListener('visibilitychange', function () {
+    if (!document.hidden) {
+      checkEasterEggElapsed();
+    }
+  });
+  window.addEventListener('focus', checkEasterEggElapsed);
+  window.addEventListener('pageshow', checkEasterEggElapsed);
+
+  function renderRouteWithEgg() {
+    renderRoute();
+    if (easterEggActive) {
+      applyMojibakeToTree(document.getElementById('appMain'));
+      applyMojibakeToTree(document.querySelector('.sub-bar'));
+    }
+  }
+
+  window.addEventListener('hashchange', renderRouteWithEgg);
+  renderRouteWithEgg();
+  syncCloudPosts(false).then(function (ok) { if (ok) renderRouteWithEgg(); });
+  setInterval(function () {
+    if (cloudConfigured() && (window.location.hash === '#/' || window.location.hash === '#/xunren')) {
+      syncCloudPosts(false).then(function (ok) { if (ok) renderRouteWithEgg(); });
+    }
+  }, 20000);
+})();
+</script>
+</body>
+</html><script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="29e9c59c-3626-4957-bc58-db7158a81ed6" data-app-host="app.netlify.com" data-account-tier="personal"></script>
