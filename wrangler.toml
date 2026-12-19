@@ -1,8 +1,9 @@
-name = "wuxi-info-api"
+
+name = "wuxi-info-web"
 main = "worker.js"
 compatibility_date = "2026-12-18"
 
 [[d1_databases]]
 binding = "DB"
 database_name = "wuxi-info-db"
-database_id = "在这里填写你创建的D1数据库ID"
+database_id = "994e3c7f-ea97-4525-9742-4e7e096979d8"
